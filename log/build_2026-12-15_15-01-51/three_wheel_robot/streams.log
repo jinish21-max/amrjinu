@@ -1,0 +1,42 @@
+[1.085s] Invoking command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build --no-deps symlink_data
+[1.326s] running develop
+[1.505s] running egg_info
+[1.505s] creating three_wheel_robot.egg-info
+[1.505s] writing three_wheel_robot.egg-info/PKG-INFO
+[1.505s] writing dependency_links to three_wheel_robot.egg-info/dependency_links.txt
+[1.506s] writing entry points to three_wheel_robot.egg-info/entry_points.txt
+[1.506s] writing requirements to three_wheel_robot.egg-info/requires.txt
+[1.506s] writing top-level names to three_wheel_robot.egg-info/top_level.txt
+[1.506s] writing manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.508s] reading manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.508s] writing manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.510s] running build_ext
+[1.510s] Creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three-wheel-robot.egg-link (link to .)
+[1.511s] Installing avoidance_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.511s] Installing encoder_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.511s] Installing lidar_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.511s] Installing odom_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.511s] Installing velocity_cmd_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.511s] 
+[1.512s] Installed /home/jinish/Documents/jinu141226/build/three_wheel_robot
+[1.512s] running symlink_data
+[1.512s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/ament_index
+[1.512s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/ament_index/resource_index
+[1.512s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/ament_index/resource_index/packages
+[1.512s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/resource/three_wheel_robot -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/ament_index/resource_index/packages
+[1.512s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/package.xml -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot
+[1.512s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.512s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/gazebo_plugins.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.512s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/wheels.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/inertia.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/common.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/sensors.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/chassis.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/robot.urdf.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/urdf/caster.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.513s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/launch
+[1.514s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/launch/sim.launch.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/launch
+[1.514s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/rviz
+[1.514s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/worlds
+[1.514s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/worlds/closed_arena.world -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/worlds
+[1.553s] Invoked command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot' returned '0': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build --no-deps symlink_data

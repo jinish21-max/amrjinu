@@ -1,0 +1,42 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <xacro:property name="wheel_radius" value="$(arg wheel_radius)"/>
+  <xacro:property name="wheel_separation" value="$(arg wheel_separation)"/>
+  <xacro:property name="wheel_width" value="$(arg wheel_width)"/>
+  <xacro:property name="chassis_length" value="$(arg chassis_length)"/>
+  <xacro:property name="chassis_width" value="$(arg chassis_width)"/>
+  <xacro:property name="chassis_height" value="$(arg chassis_height)"/>
+  <xacro:property name="base_mass" value="$(arg base_mass)"/>
+  <xacro:property name="wheel_mass" value="$(arg wheel_mass)"/>
+  <xacro:property name="caster_radius" value="$(arg caster_radius)"/>
+  <xacro:property name="caster_mass" value="$(arg caster_mass)"/>
+  <xacro:property name="base_link_z" value="$(arg base_link_z)"/>
+  <xacro:property name="drive_wheel_x" value="$(arg drive_wheel_x)"/>
+  <xacro:property name="caster_x" value="$(arg caster_x)"/>
+  <xacro:property name="laser_x" value="$(arg laser_x)"/>
+  <xacro:property name="laser_z" value="$(arg laser_z)"/>
+  <xacro:property name="imu_x" value="$(arg imu_x)"/>
+  <xacro:property name="imu_z" value="$(arg imu_z)"/>
+  <xacro:property name="lidar_samples" value="$(arg lidar_samples)"/>
+  <xacro:property name="lidar_min_range" value="$(arg lidar_min_range)"/>
+  <xacro:property name="lidar_max_range" value="$(arg lidar_max_range)"/>
+  <xacro:property name="lidar_rate" value="$(arg lidar_rate)"/>
+  <xacro:property name="lidar_noise_std" value="$(arg lidar_noise_std)"/>
+  <xacro:property name="imu_rate" value="$(arg imu_rate)"/>
+  <xacro:property name="imu_gyro_noise_std" value="$(arg imu_gyro_noise_std)"/>
+  <xacro:property name="imu_gyro_bias" value="$(arg imu_gyro_bias)"/>
+  <xacro:property name="imu_accel_noise_std" value="$(arg imu_accel_noise_std)"/>
+  <xacro:property name="cmd_vel_topic" value="$(arg cmd_vel_topic)"/>
+  <xacro:property name="joint_states_topic" value="$(arg joint_states_topic)"/>
+  <xacro:property name="gazebo_odom_topic" value="$(arg gazebo_odom_topic)"/>
+  <xacro:property name="ground_truth_odom_topic" value="$(arg ground_truth_odom_topic)"/>
+  <xacro:property name="lidar_topic" value="$(arg lidar_topic)"/>
+  <xacro:property name="imu_topic" value="$(arg imu_topic)"/>
+
+  <!-- Derived geometry -->
+  <xacro:property name="wheel_y" value="${wheel_separation / 2.0}"/>
+  <xacro:property name="wheel_z" value="${wheel_radius - base_link_z}"/>
+  <xacro:property name="caster_z" value="${caster_radius - base_link_z}"/>
+
+</robot>

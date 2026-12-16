@@ -1,0 +1,55 @@
+<?xml version="1.0"?>
+<robot name="three_wheel_robot" xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Geometry, mass and sensor-noise arguments. All values are supplied by
+       three_wheel_robot_bringup/config/{robot,sensors}.yaml through the launch
+       layer. The defaults below keep standalone xacro usage possible. -->
+  <xacro:arg name="wheel_radius" default="0.05"/>
+  <xacro:arg name="wheel_separation" default="0.30"/>
+  <xacro:arg name="wheel_width" default="0.03"/>
+  <xacro:arg name="chassis_length" default="0.30"/>
+  <xacro:arg name="chassis_width" default="0.20"/>
+  <xacro:arg name="chassis_height" default="0.10"/>
+  <xacro:arg name="base_mass" default="5.0"/>
+  <xacro:arg name="wheel_mass" default="0.3"/>
+  <xacro:arg name="caster_radius" default="0.025"/>
+  <xacro:arg name="caster_mass" default="0.05"/>
+  <xacro:arg name="base_link_z" default="0.075"/>
+  <xacro:arg name="drive_wheel_x" default="-0.05"/>
+  <xacro:arg name="caster_x" default="0.13"/>
+  <xacro:arg name="laser_x" default="0.10"/>
+  <xacro:arg name="laser_z" default="0.09"/>
+  <xacro:arg name="imu_x" default="-0.02"/>
+  <xacro:arg name="imu_z" default="0.02"/>
+  <xacro:arg name="lidar_samples" default="360"/>
+  <xacro:arg name="lidar_min_range" default="0.12"/>
+  <xacro:arg name="lidar_max_range" default="6.0"/>
+  <xacro:arg name="lidar_rate" default="10.0"/>
+  <xacro:arg name="lidar_noise_std" default="0.01"/>
+  <xacro:arg name="imu_rate" default="100.0"/>
+  <xacro:arg name="imu_gyro_noise_std" default="0.002"/>
+  <xacro:arg name="imu_gyro_bias" default="0.001"/>
+  <xacro:arg name="imu_accel_noise_std" default="0.02"/>
+  <xacro:arg name="cmd_vel_topic" default="/cmd_vel"/>
+  <xacro:arg name="joint_states_topic" default="/joint_states"/>
+  <xacro:arg name="gazebo_odom_topic" default="/gazebo/odom"/>
+  <xacro:arg name="ground_truth_odom_topic" default="/ground_truth/odom"/>
+  <xacro:arg name="lidar_topic" default="/scan"/>
+  <xacro:arg name="imu_topic" default="/imu/data"/>
+
+  <xacro:include filename="common.xacro"/>
+  <xacro:include filename="inertia.xacro"/>
+  <xacro:include filename="chassis.xacro"/>
+  <xacro:include filename="wheels.xacro"/>
+  <xacro:include filename="caster.xacro"/>
+  <xacro:include filename="sensors.xacro"/>
+  <xacro:include filename="gazebo_plugins.xacro"/>
+
+  <xacro:chassis/>
+  <xacro:drive_wheel side="left" reflect="1"/>
+  <xacro:drive_wheel side="right" reflect="-1"/>
+  <xacro:caster/>
+  <xacro:sensors/>
+  <xacro:gazebo_plugins/>
+
+</robot>

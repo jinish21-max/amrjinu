@@ -1,0 +1,63 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Box of size x (length), y (width), z (height), uniformly dense.
+       Ixx = m/12 (y^2 + z^2)
+       Iyy = m/12 (x^2 + z^2)
+       Izz = m/12 (x^2 + y^2) -->
+  <xacro:macro name="box_inertia" params="mass x y z">
+    <inertial>
+      <mass value="${mass}"/>
+      <inertia
+        ixx="${mass * (y * y + z * z) / 12.0}"
+        ixy="0.0" ixz="0.0"
+        iyy="${mass * (x * x + z * z) / 12.0}"
+        iyz="0.0"
+        izz="${mass * (x * x + y * y) / 12.0}"/>
+    </inertial>
+  </xacro:macro>
+
+  <!-- Solid cylinder whose symmetry axis is y (drive wheel).
+       Iyy = 1/2 m r^2 (spin axis)
+       Ixx = Izz = m/12 (3 r^2 + L^2) -->
+  <xacro:macro name="cylinder_inertia_y" params="mass radius length">
+    <inertial>
+      <mass value="${mass}"/>
+      <inertia
+        ixx="${mass * (3.0 * radius * radius + length * length) / 12.0}"
+        ixy="0.0" ixz="0.0"
+        iyy="${0.5 * mass * radius * radius}"
+        iyz="0.0"
+        izz="${mass * (3.0 * radius * radius + length * length) / 12.0}"/>
+    </inertial>
+  </xacro:macro>
+
+  <!-- Solid cylinder whose symmetry axis is z (LiDAR puck).
+       Izz = 1/2 m r^2
+       Ixx = Iyy = m/12 (3 r^2 + L^2) -->
+  <xacro:macro name="cylinder_inertia_z" params="mass radius length">
+    <inertial>
+      <mass value="${mass}"/>
+      <inertia
+        ixx="${mass * (3.0 * radius * radius + length * length) / 12.0}"
+        ixy="0.0" ixz="0.0"
+        iyy="${mass * (3.0 * radius * radius + length * length) / 12.0}"
+        iyz="0.0"
+        izz="${0.5 * mass * radius * radius}"/>
+    </inertial>
+  </xacro:macro>
+
+  <!-- Solid sphere: I = 2/5 m r^2 about every axis. -->
+  <xacro:macro name="sphere_inertia" params="mass radius">
+    <inertial>
+      <mass value="${mass}"/>
+      <inertia
+        ixx="${0.4 * mass * radius * radius}"
+        ixy="0.0" ixz="0.0"
+        iyy="${0.4 * mass * radius * radius}"
+        iyz="0.0"
+        izz="${0.4 * mass * radius * radius}"/>
+    </inertial>
+  </xacro:macro>
+
+</robot>

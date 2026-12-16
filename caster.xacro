@@ -1,0 +1,43 @@
+<?xml version="1.0"?>
+<robot xmlns:xacro="http://www.ros.org/wiki/xacro">
+
+  <!-- Passive front caster: frictionless sphere. A fixed joint is physically
+       equivalent to a free sphere with mu = 0 and avoids an extra joint state. -->
+  <xacro:macro name="caster">
+    <link name="caster_link">
+      <visual>
+        <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+        <geometry>
+          <sphere radius="${caster_radius}"/>
+        </geometry>
+        <material name="caster_grey">
+          <color rgba="0.5 0.5 0.5 1.0"/>
+        </material>
+      </visual>
+      <collision>
+        <origin xyz="0.0 0.0 0.0" rpy="0.0 0.0 0.0"/>
+        <geometry>
+          <sphere radius="${caster_radius}"/>
+        </geometry>
+      </collision>
+      <xacro:sphere_inertia mass="${caster_mass}" radius="${caster_radius}"/>
+    </link>
+
+    <joint name="caster_joint" type="fixed">
+      <parent link="base_link"/>
+      <child link="caster_link"/>
+      <origin xyz="${caster_x} 0.0 ${caster_z}" rpy="0.0 0.0 0.0"/>
+    </joint>
+
+    <gazebo reference="caster_link">
+      <mu1>0.05</mu1>
+      <mu2>0.05</mu2>
+      <kp>100000000.0</kp>
+      <kd>1.0</kd>
+      <minDepth>0.001</minDepth>
+      <maxVel>0.01</maxVel>
+      <material>Gazebo/Grey</material>
+    </gazebo>
+  </xacro:macro>
+
+</robot>

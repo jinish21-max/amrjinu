@@ -1,0 +1,7 @@
+[console_scripts]
+avoidance_node = three_wheel_robot.avoidance_node:main
+encoder_node = three_wheel_robot.encoder_node:main
+lidar_node = three_wheel_robot.lidar_node:main
+odom_node = three_wheel_robot.odom_node:main
+velocity_cmd_node = three_wheel_robot.velocity_cmd_node:main
+

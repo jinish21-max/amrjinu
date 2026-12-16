@@ -1,0 +1,23 @@
+[0.913s] Invoking command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build --no-deps symlink_data
+[1.146s] running develop
+[1.302s] running egg_info
+[1.302s] writing three_wheel_robot.egg-info/PKG-INFO
+[1.302s] writing dependency_links to three_wheel_robot.egg-info/dependency_links.txt
+[1.302s] writing entry points to three_wheel_robot.egg-info/entry_points.txt
+[1.302s] writing requirements to three_wheel_robot.egg-info/requires.txt
+[1.302s] writing top-level names to three_wheel_robot.egg-info/top_level.txt
+[1.304s] reading manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.306s] writing manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.307s] running build_ext
+[1.307s] Creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three-wheel-robot.egg-link (link to .)
+[1.308s] Installing avoidance_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.309s] Installing encoder_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.309s] Installing lidar_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.309s] Installing odom_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.309s] Installing velocity_cmd_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.309s] 
+[1.310s] Installed /home/jinish/Documents/jinu141226/build/three_wheel_robot
+[1.310s] running symlink_data
+[1.310s] symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/worlds/closed_arena.world -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/worlds
+[1.310s] error: can't copy '/home/jinish/Documents/jinu141226/build/three_wheel_robot/worlds/simple_env.world': doesn't exist or not a regular file
+[1.346s] Invoked command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot' returned '1': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build --no-deps symlink_data

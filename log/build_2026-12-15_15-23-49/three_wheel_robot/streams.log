@@ -1,0 +1,21 @@
+[0.784s] Invoking command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build --no-deps symlink_data
+[1.005s] running develop
+[1.166s] running egg_info
+[1.166s] writing three_wheel_robot.egg-info/PKG-INFO
+[1.166s] writing dependency_links to three_wheel_robot.egg-info/dependency_links.txt
+[1.166s] writing entry points to three_wheel_robot.egg-info/entry_points.txt
+[1.166s] writing requirements to three_wheel_robot.egg-info/requires.txt
+[1.166s] writing top-level names to three_wheel_robot.egg-info/top_level.txt
+[1.168s] reading manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.170s] writing manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+[1.171s] running build_ext
+[1.171s] Creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three-wheel-robot.egg-link (link to .)
+[1.172s] Installing avoidance_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.173s] Installing encoder_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.173s] Installing lidar_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.173s] Installing odom_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.173s] Installing velocity_cmd_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.173s] 
+[1.173s] Installed /home/jinish/Documents/jinu141226/build/three_wheel_robot
+[1.173s] running symlink_data
+[1.199s] Invoked command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot' returned '0': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build --no-deps symlink_data

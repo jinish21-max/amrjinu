@@ -1,0 +1,65 @@
+[0.593s] Invoking command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build
+[0.811s] running develop
+[0.938s] Removing /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three-wheel-robot.egg-link (link to .)
+[0.966s] Invoked command in '/home/jinish/Documents/jinu141226/build/three_wheel_robot' returned '0': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py develop --uninstall --editable --build-directory /home/jinish/Documents/jinu141226/build/three_wheel_robot/build
+[0.968s] Invoking command in '/home/jinish/Documents/jinu141226/src/three_wheel_robot': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/three_wheel_robot build --build-base /home/jinish/Documents/jinu141226/build/three_wheel_robot/build install --record /home/jinish/Documents/jinu141226/build/three_wheel_robot/install.log --install-scripts $base/lib/three_wheel_robot --single-version-externally-managed install_data --force
+[1.201s] running egg_info
+[1.201s] writing ../../build/three_wheel_robot/three_wheel_robot.egg-info/PKG-INFO
+[1.202s] writing dependency_links to ../../build/three_wheel_robot/three_wheel_robot.egg-info/dependency_links.txt
+[1.202s] writing entry points to ../../build/three_wheel_robot/three_wheel_robot.egg-info/entry_points.txt
+[1.202s] writing requirements to ../../build/three_wheel_robot/three_wheel_robot.egg-info/requires.txt
+[1.203s] writing top-level names to ../../build/three_wheel_robot/three_wheel_robot.egg-info/top_level.txt
+[1.206s] reading manifest file '../../build/three_wheel_robot/three_wheel_robot.egg-info/SOURCES.txt'
+[1.208s] writing manifest file '../../build/three_wheel_robot/three_wheel_robot.egg-info/SOURCES.txt'
+[1.208s] running build
+[1.208s] running build_py
+[1.209s] creating /home/jinish/Documents/jinu141226/build/three_wheel_robot/build
+[1.209s] creating /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib
+[1.209s] creating /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.209s] copying three_wheel_robot/encoder_node.py -> /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.209s] copying three_wheel_robot/velocity_cmd_node.py -> /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.209s] copying three_wheel_robot/odom_node.py -> /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.210s] copying three_wheel_robot/__init__.py -> /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.210s] copying three_wheel_robot/avoidance_node.py -> /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.210s] copying three_wheel_robot/lidar_node.py -> /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot
+[1.211s] running install
+[1.211s] running install_lib
+[1.213s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.213s] copying /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot/encoder_node.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.213s] copying /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot/velocity_cmd_node.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.214s] copying /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot/odom_node.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.214s] copying /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot/__init__.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.216s] copying /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot/avoidance_node.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.216s] copying /home/jinish/Documents/jinu141226/build/three_wheel_robot/build/lib/three_wheel_robot/lidar_node.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot
+[1.217s] byte-compiling /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot/encoder_node.py to encoder_node.cpython-310.pyc
+[1.219s] byte-compiling /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot/velocity_cmd_node.py to velocity_cmd_node.cpython-310.pyc
+[1.221s] byte-compiling /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot/odom_node.py to odom_node.cpython-310.pyc
+[1.223s] byte-compiling /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot/__init__.py to __init__.cpython-310.pyc
+[1.225s] byte-compiling /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot/avoidance_node.py to avoidance_node.cpython-310.pyc
+[1.225s] byte-compiling /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot/lidar_node.py to lidar_node.cpython-310.pyc
+[1.226s] running install_data
+[1.227s] copying resource/three_wheel_robot -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/ament_index/resource_index/packages
+[1.229s] copying package.xml -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot
+[1.229s] copying urdf/gazebo_plugins.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.229s] copying urdf/wheels.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.230s] copying urdf/inertia.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.231s] copying urdf/common.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.232s] copying urdf/sensors.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.233s] copying urdf/chassis.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.234s] copying urdf/robot.urdf.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.235s] copying urdf/caster.xacro -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/urdf
+[1.235s] copying launch/sim.launch.py -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/launch
+[1.236s] creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/config
+[1.236s] copying config/ekf.yaml -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/config
+[1.236s] copying config/nav2_params.yaml -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/config
+[1.237s] copying worlds/closed_arena.world -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/worlds
+[1.237s] running install_egg_info
+[1.241s] Copying ../../build/three_wheel_robot/three_wheel_robot.egg-info to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three_wheel_robot-0.0.1-py3.10.egg-info
+[1.248s] running install_scripts
+[1.283s] Installing avoidance_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.284s] Installing encoder_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.284s] Installing lidar_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.285s] Installing odom_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.286s] Installing velocity_cmd_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+[1.286s] writing list of installed files to '/home/jinish/Documents/jinu141226/build/three_wheel_robot/install.log'
+[1.319s] Invoked command in '/home/jinish/Documents/jinu141226/src/three_wheel_robot' returned '0': PYTHONPATH=/home/jinish/Documents/jinu141226/build/three_wheel_robot/prefix_override:/usr/lib/python3/dist-packages/colcon_core/task/python/colcon_distutils_commands:/home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages:${PYTHONPATH} /usr/bin/python3 -W ignore:setup.py install is deprecated -W ignore:easy_install command is deprecated setup.py egg_info --egg-base ../../build/three_wheel_robot build --build-base /home/jinish/Documents/jinu141226/build/three_wheel_robot/build install --record /home/jinish/Documents/jinu141226/build/three_wheel_robot/install.log --install-scripts $base/lib/three_wheel_robot --single-version-externally-managed install_data --force

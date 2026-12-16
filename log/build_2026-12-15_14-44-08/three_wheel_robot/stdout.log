@@ -1,0 +1,20 @@
+running develop
+running egg_info
+writing three_wheel_robot.egg-info/PKG-INFO
+writing dependency_links to three_wheel_robot.egg-info/dependency_links.txt
+writing entry points to three_wheel_robot.egg-info/entry_points.txt
+writing requirements to three_wheel_robot.egg-info/requires.txt
+writing top-level names to three_wheel_robot.egg-info/top_level.txt
+reading manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+writing manifest file 'three_wheel_robot.egg-info/SOURCES.txt'
+running build_ext
+Creating /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/python3.10/site-packages/three-wheel-robot.egg-link (link to .)
+Installing avoidance_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+Installing encoder_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+Installing lidar_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+Installing odom_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+Installing velocity_cmd_node script to /home/jinish/Documents/jinu141226/install/three_wheel_robot/lib/three_wheel_robot
+
+Installed /home/jinish/Documents/jinu141226/build/three_wheel_robot
+running symlink_data
+symbolically linking /home/jinish/Documents/jinu141226/build/three_wheel_robot/worlds/simple_env.world -> /home/jinish/Documents/jinu141226/install/three_wheel_robot/share/three_wheel_robot/worlds
